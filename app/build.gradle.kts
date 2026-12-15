@@ -20,10 +20,10 @@ android {
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.vmq.monitor"
+        applicationId = "cn.ai0123.monitor"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
+        versionCode = 2
         versionName = "1.0.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         buildConfigField("String", "BUILD_TIME", "\"$buildTime\"")
