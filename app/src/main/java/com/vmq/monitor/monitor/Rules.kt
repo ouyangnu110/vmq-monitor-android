@@ -73,14 +73,14 @@ object Rules {
             pkg = "com.tencent.mm",
             type = 1,
             titleEquals = listOf("微信支付"),
-            contentContainsAny = listOf("微信支付收款", "二维码赞赏到账"),
+            contentContainsAny = listOf("微信支付收款", "二维码赞赏到账", "个人收款码到账"),
             moneyFrom = MoneySource.CONTENT
         ),
         MatchRule(
             pkg = "com.tencent.mm",
             type = 1,
             titleEquals = listOf("微信收款助手"),
-            contentContainsAny = listOf("微信支付收款", "收款到账"),
+            contentContainsAny = listOf("微信支付收款", "收款到账", "个人收款码到账"),
             moneyFrom = MoneySource.CONTENT
         ),
         MatchRule(
