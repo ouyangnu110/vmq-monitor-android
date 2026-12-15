@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">V免签监控端</string>
-    <string name="service_notice_label">V免签监控端 · 通知监听</string>
+    <string name="app_name">AI0123助手</string>
+    <string name="service_notice_label">AI0123助手 · 通知监听</string>
 
     <!-- 面板 -->
     <string name="tab_monitor">监控</string>
@@ -84,7 +84,7 @@
     <!-- 关于 -->
     <string name="about_usage_title">使用说明</string>
     <string name="about_step1_title">授予「通知使用权」</string>
-    <string name="about_step1_desc">设置 → 通知 → 通知使用权 → 找到「V免签监控端」打开。没有这个权限，一条通知都收不到。</string>
+    <string name="about_step1_desc">设置 → 通知 → 通知使用权 → 找到「AI0123助手」打开。没有这个权限，一条通知都收不到。</string>
     <string name="about_step2_title">填写配置</string>
     <string name="about_step2_desc">在「配置」页扫码或手工填写「域名/密钥/通道ID,类型」。地址不用带 https://，协议是固定的。</string>
     <string name="about_step3_title">开始监控</string>
